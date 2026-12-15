@@ -37,11 +37,11 @@ Hi, I'm Dhiraj Kushwaha — a Full Stack Developer from India who enjoys buildin
 
 ### 📊 GitHub Stats
 
-<p align="left">
-  <img width="50%" src="https://streak-stats.vercel.app?user=dhirajkushwaha01&theme=react" alt="GitHub Stats" />
-</p>
 
-![](https://nirzak-streak-stats.vercel.app/?user=dhirajkushwaha01&theme=dark&hide_border=false)
+
+<p align="left">
+  <img width="50%" src="https://streak-stats.demolab.com/?user=dhirajkushwaha01&theme=dark&hide_border=false" alt="GitHub Streak Stats Dark" />
+</p>
 
 ---
 
