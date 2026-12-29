@@ -40,7 +40,7 @@ Hi, I'm Dhiraj Kushwaha — a Full Stack Developer from India who enjoys buildin
 
 
 <p align="left">
-  <img width="50%" src="https://streak-stats.demolab.com/?user=dhirajkushwaha01&theme=dark&hide_border=false" alt="GitHub Streak Stats Dark" />
+  <img width="50%" src="https://streak-stats.demolab.com/?user=dhirajkushwaha01&theme=dark&hide_border=false&v=3" alt="GitHub Streak Stats Dark" />
 </p>
 
 ---
